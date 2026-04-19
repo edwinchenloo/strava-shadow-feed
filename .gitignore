@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+.gemini/
+.claude/
+package-lock.json
+*.log

@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Strava Shadow Scraper",
+  "version": "1.0",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.strava.com/dashboard*"],
+      "js": ["dist/content.js"]
+    }
+  ]
+}
